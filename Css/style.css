@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    margin: auto;
+    width: 80%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+.d-flex{
+    display: flex;
+}
+.justify-content{
+   gap:60px;
+}
+.wrap{
+    flex-wrap: wrap;
+}
+.w-30{
+    width: 28%;
+}
+
+p{
+     font-size: 15px;
+}
+.pb{
+    padding-bottom: 8%;
+}
+.mb{
+    margin-bottom: 4%;
+}
+.pt{
+    padding-top: 4%;
+}
+.bg-color{
+    color: orange;
+}
+.card, .card-green, .card-red, .card-purple, .card-pink, .card-blue{
+    background-color: rgb(21, 21, 21);
+    border: 2px solid rgb(21, 21, 21);
+    border-radius: 10px;
+    padding: 2%; 
+    font-size: 22px; 
+    position: relative;
+    overflow: hidden;
+}
+/*orange*/
+.card::before{
+    content:'';
+    background-color: orange;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card:hover span{
+    color: white;
+}
+
+.card:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
+
+.position-relative{
+    position: relative ;
+    z-index: 2;       
+}
+/*Green*/
+.card-green::before{
+    content:'';
+    background-color: green;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card-green:hover span{
+    color: white;
+}
+
+.card-green:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
+/*red*/
+.card-red::before{
+    content:'';
+    background-color: red;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card-red:hover span{
+    color: white;
+}
+
+.card-red:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
+ /*purple*/
+.card-purple::before{
+    content:'';
+    background-color: purple;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card-purple:hover span{
+    color: white;
+}
+
+.card-purple:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
+ /*pink*/
+.card-pink::before{
+    content:'';
+    background-color: deeppink;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card-pink:hover span{
+    color: white;
+}
+
+.card-pink:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
+ /*blue*/
+.card-blue::before{
+    content:'';
+    background-color: blue;
+    position: absolute;
+    left:91%;
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+    top:-22px; 
+}
+.card-blue:hover span{
+    color: white;
+}
+
+.card-blue:hover::before{
+    transform: scale(18);
+    transition: 0.5s;
+    z-index: 1;
+ }
